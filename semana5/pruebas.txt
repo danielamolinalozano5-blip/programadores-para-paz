@@ -1,0 +1,7 @@
+http://localhost:3000
+cuando se ejecuto la url me aparece Servidor activo
+http://localhost:3000/saludo
+cuando se ejecuto la url me aparece hola comunidad
+http://localhost:3000/mensaje/daniela
+cuando se ejecuto la url me aparece hola daniela
+

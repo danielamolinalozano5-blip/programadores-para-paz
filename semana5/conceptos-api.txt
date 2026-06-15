@@ -1,0 +1,5 @@
+la ruta http://localhost:3000/reporte cuando se ejecuta en el navegaror me aparece "No se puede obtener /reportar" Pero cuando se ejecuta en POTS se ve el cuerpo del mensaje asi {
+    "estado": "Reporte recibido Daniela",
+    "mensaje": "Prueba de mensaje en postman con Daniela"
+} 
+En una aplicacion comunitaria podria servir para recibir reportes ciudadanos, alertas de seguridad,solicitudes de ayuda, daños en enviada por la comunidad   
