@@ -1,0 +1,20 @@
+Pregunta 7
+Construir backlog básico.
+
+-Como ciudadano quiero registrar una incidencia para dejar evidencia del caso.
+
+-Como coordinador quiero recibir una alerta en Telegram para revisar un nuevo reporte.
+
+-Como miembro del equipo quiero consultar los reportes registrados para hacer seguimiento.
+
+-Como administrador quiero actualizar el estado de los reportes para mantener informada a la comunidad.
+
+-Como ciudadano quiero consultar el estado de mi reporte para conocer el avance del proceso.
+
+Orden de prioridad:
+
+1. Registrar una incidencia.
+2. Recibir una alerta en Telegram.
+3. Consultar los reportes registrados.
+4. Actualizar el estado de los reportes.
+5. Consultar el estado del reporte.

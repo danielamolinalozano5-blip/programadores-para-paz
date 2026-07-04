@@ -1,0 +1,19 @@
+Pregunta 8
+Definir una iteración simple.
+
+¿Qué 2 tareas del backlog harías primero?
+
+R:Primero desarrollaría la función para registrar una incidencia y la notificación automática en Telegram cuando se genere un nuevo reporte.
+
+¿Por qué son las más importantes?
+
+R:Porque permiten recopilar la información de la comunidad desde el inicio y avisar rápidamente al equipo encargado para dar seguimiento a los casos.
+
+¿Qué significa para ti que una tarea esté "terminada"?
+
+R:Para mí una tarea está terminada cuando:
+
+- Funciona correctamente.
+- Fue probada y no presenta errores.
+- Quedó registrada en Git mediante un commit.
+- Tiene evidencia de su funcionamiento.
