@@ -1,0 +1,23 @@
+Diseñar modelo de datos simple.
+
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha
+
+Propósito:
+Guardar las causas o reportes comunitarios que serán publicados en la plataforma para que puedan ser consultados y recibir seguimiento.
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- nombre_usuario
+- fecha
+
+Propósito:
+Registrar los apoyos que recibe cada causa para llevar un control de la participación de la comunidad y conocer el interés en cada iniciativa.

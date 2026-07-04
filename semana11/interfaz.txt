@@ -1,0 +1,4 @@
+Pregunta 9
+
+Explicar la interfaz básica.
+La interfaz tendría un formulario para crear una nueva causa comunitaria, donde el usuario pueda ingresar el título, la descripción y la fecha del reporte. También mostraría una lista con las causas disponibles para que cualquier persona pueda consultarlas fácilmente. Cada causa tendría un botón para apoyar la iniciativa y un contador que indique cuántos apoyos ha recibido. Además, la plataforma tendría un diseño sencillo, organizado y fácil de utilizar. La información personal de los usuarios no sería visible para proteger su privacidad.

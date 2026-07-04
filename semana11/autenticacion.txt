@@ -1,0 +1,4 @@
+Pregunta 8
+
+Explicar autenticación.
+El login es el proceso mediante el cual un usuario ingresa a una aplicación utilizando sus credenciales para ser identificado de forma segura. Gracias a la autenticación, el sistema puede controlar qué funciones puede utilizar cada persona según su rol. Algunas rutas deben estar protegidas porque contienen información privada o permiten realizar cambios importantes dentro de la plataforma. De esta manera se evita que personas no autorizadas accedan a datos o realicen modificaciones indebidas. No deben exponerse públicamente contraseñas, documentos de identidad, teléfonos, direcciones, tokens, claves de API ni ningún dato sensible de la comunidad.
